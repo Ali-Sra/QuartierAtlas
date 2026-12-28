@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuartierAtlas · Stadt Lichtenau am Fluss</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+<header><div><b><img alt="" src="images/logo.svg">QuartierAtlas</b><span>Sozialplanung &nbsp; / &nbsp; Modellstadt Lichtenau am Fluss</span><a href="/api/requests.csv">↓ Jahresdaten · CSV</a></div></header>
+<main>
+<div class="line"><div><small>SOZIALBERICHT &nbsp; / &nbsp; 2026</small><h1>Beratung vor Ort</h1></div>
+<div class="filters">
+<select id="service" aria-label="Angebot"><option value="">Alle Angebote</option><option>Familie</option><option>Wohnen</option><option>Teilhabe</option></select>
+<select id="month" aria-label="Zeitraum"><option value="">Gesamtjahr</option></select>
+<button id="reset">Zurücksetzen</button></div></div>
+<p id="scope" role="status">Daten werden geladen …</p>
+<section id="cards"></section>
+<div class="grid">
+<article><div class="line"><h2>Versorgungsquote</h2><a href="/api/areas.geojson" download>GeoJSON ↓</a></div>
+<p>Quartier auswählen, um die Kennzahlen einzugrenzen.</p>
+<div id="map" role="region" aria-label="Schematische Karte der neun Modellquartiere"></div>
+<div class="legend"></div></article>
+<div class="side">
+<article><h2>Offene Anfragen</h2><p id="note"></p><div id="ranking"></div></article>
+<article><h2 id="chartTitle">Anfragen im Jahresverlauf</h2><div class="plot"><canvas id="trend" aria-label="Anfragen je Monat"></canvas></div></article>
+</div></div>
+<footer>Fiktive Stadt · Synthetische Daten · Eine Anfrage gilt als versorgt, wenn ein Beratungstermin vermittelt wurde.</footer>
+</main>
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/chart.umd.js"></script>
+<script src="js/api.js"></script>
+<script src="js/map.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/export.js"></script>
+<script src="js/filters.js"></script>
+<script src="js/app.js"></script>
+</html>

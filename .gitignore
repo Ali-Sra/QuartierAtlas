@@ -1,0 +1,108 @@
+# ==========================================
+# QuartierAtlas - .NET / ASP.NET Core
+# ==========================================
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# JetBrains Rider
+.idea/
+*.DotSettings.user
+
+# .NET temporary files
+*.dll
+*.exe
+*.pdb
+*.cache
+*.tmp
+*.nupkg
+*.snupkg
+*.binlog
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local configuration and secrets
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+*.pfx
+*.p12
+*.pem
+*.key
+*.pubxml
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+*.bak
+pgdata/
+
+# Logs
+logs/
+*.log
+
+# Unit tests and coverage
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+*.trx
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Power BI temporary files
+*.pbix.lock
+*.pbit.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Local Windows distribution
+/Windows/
+/Start-Windows.cmd
+/QuartierAtlas.html
+/START.txt

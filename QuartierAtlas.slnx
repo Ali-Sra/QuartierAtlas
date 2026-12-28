@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/QuartierAtlas.csproj" />
+  </Folder>
+  <Project Path="tests/QuartierAtlas.Tests.csproj" />
+</Solution>

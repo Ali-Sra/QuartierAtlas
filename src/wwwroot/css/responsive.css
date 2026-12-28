@@ -1,0 +1,5 @@
+@media(max-width:900px){.grid{grid-template-columns:1fr}header span{display:none}section{grid-template-columns:1fr 1fr}}
+@media(max-width:530px){header div{gap:4px}header b{font-size:18px}header a{font-size:11px}article,section div{padding:13px}section,.grid{gap:8px}select,button{font-size:13px;padding:7px}strong{font-size:25px}.legend{gap:6px}}
+article,.side,.grid,.plot,#map{min-width:0}
+.grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}

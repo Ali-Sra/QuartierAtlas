@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [{
+    "name": "QuartierAtlas",
+    "type": "coreclr",
+    "request": "launch",
+    "preLaunchTask": "Build",
+    "program": "${workspaceFolder}/src/bin/Debug/net10.0/QuartierAtlas.dll",
+    "cwd": "${workspaceFolder}/src",
+    "args": ["--urls", "http://127.0.0.1:5180"],
+    "env": {"ASPNETCORE_ENVIRONMENT":"Development"},
+    "serverReadyAction": {"action":"openExternally","pattern":"Now listening on: (https?://\\S+)"}
+  }]
+}

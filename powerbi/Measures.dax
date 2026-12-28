@@ -1,0 +1,7 @@
+Anzahl = COUNTROWS(Anfragen)
+
+Vermittelt = SUM(Anfragen[Versorgt])
+
+Offen = [Anzahl] - [Vermittelt]
+
+Versorgungsquote = DIVIDE([Vermittelt], [Anzahl])

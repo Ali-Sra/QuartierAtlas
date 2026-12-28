@@ -1,0 +1,20 @@
+name: QuartierAtlas
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet test tests -c Release
+      - name: API checks
+        run: |
+          dotnet run --project src -c Release --no-build --urls http://127.0.0.1:5180 &
+          pid=$!
+          trap 'kill "$pid"' EXIT
+          curl -fsS --retry 12 --retry-connrefused --retry-delay 1 http://127.0.0.1:5180/health
+          python3 tests/api.py

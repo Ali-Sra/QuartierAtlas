@@ -1,0 +1,20 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f6;color:#102f3c;font:15px Arial,sans-serif}
+header{background:#102f3c;color:white}
+main,header div{width:min(1150px,93%);margin:auto}
+header div,header b,.line,.filters,.legend,.bar{display:flex;align-items:center;gap:14px}
+header div{height:74px;gap:34px}
+header b{font-size:22px;letter-spacing:-.7px;gap:10px}
+header span{color:#c6d9db;font-size:14px}
+a{color:#087468;text-decoration:none;font-weight:bold;font-size:13px}
+header a{margin-left:auto;color:#95f0d9}
+main{padding:32px 0}
+.line{justify-content:space-between;flex-wrap:wrap}
+small{font-size:11px;color:#087468;font-weight:bold;letter-spacing:2px}
+h1{font-size:36px;margin:6px 0 0;letter-spacing:-1.3px}
+h2{font-size:19px;margin:0;letter-spacing:-.4px}
+select,button{color:inherit;font:inherit;cursor:pointer;background:white;border:1px solid #d6e0e1;border-radius:8px;padding:10px}
+button:hover,a:hover{text-decoration:underline}
+.filters{gap:7px;flex-wrap:wrap}
+p,footer{font-size:14px;color:#526b76;margin:8px 0 14px;line-height:1.4}
+#scope{font-weight:bold;margin:20px 0 10px}
